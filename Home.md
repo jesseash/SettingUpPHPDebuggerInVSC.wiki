@@ -1,1 +1,1 @@
-In this section I will demonstrate how to get Internet Explorer running in tandem with Xdebug and PHP Debug which is used to debug PHP scripts in Visual Studio Code. The tools used here are all free and open source. Through my searches I have not come across any straight forward demonstrations that show you how to configure VSC so that the browser is running in tandem with the PHP debugger.
+see my [linkedin article](https://www.linkedin.com/pulse/how-configure-visual-studio-code-php-debugger-run-tandem-jesse-ash/?published=t)
