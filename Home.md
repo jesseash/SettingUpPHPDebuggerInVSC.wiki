@@ -1,1 +1,1 @@
-see my [linkedin article](https://www.linkedin.com/pulse/how-configure-visual-studio-code-php-debugger-run-tandem-jesse-ash/?published=t)
+Please note this project is a work in progress. Generally it will work provided the powershell script launch.ps1 is open. I would like to figure out a way to have the ps script run without the user having to manually open it.
